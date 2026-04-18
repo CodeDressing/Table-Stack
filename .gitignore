@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.toc
+*.pkg
+*.spec
+*.zip
+*.html
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (ignore your local data, but keep folder structure)
+data/*.db
+data/*.json
+
+# Models (these are binary and large)
+models/*.pkl
+
+# Compiled Python
+*.pyc
